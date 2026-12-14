@@ -1,0 +1,17 @@
+{
+  "name": "course-registration-database",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A beginner-friendly SQLite database example using Node.js",
+  "main": "src/init-db.js",
+  "scripts": {
+    "start": "node src/init-db.js",
+    "db:init": "node src/init-db.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1"
+  },
+  "allowScripts": {
+    "better-sqlite3@12.11.1": true
+  }
+}
